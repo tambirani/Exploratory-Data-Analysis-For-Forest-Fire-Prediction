@@ -1,0 +1,2 @@
+# Exploratory-Data-Analysis-For-Forest-Fire-Prediction
+Forest Fire Prediction EDA explores ERA5 climate data and historical fire records to uncover patterns influencing wildfires. Temperature, precipitation, and wind speed are analyzed through cleaning, visualization, and correlation techniques. The study identifies key environmental factors and prepares features for reliable fire prediction models.
